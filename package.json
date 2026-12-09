@@ -23,6 +23,15 @@
   "peerDependencies": {
     "@babel/runtime": "7.x"
   },
+  "overrides": {
+    "ws": "^8.23.0",
+    "@ethersproject/providers": {
+      "ws": "^7.5.14"
+    },
+    "webpack-bundle-analyzer": {
+      "ws": "^7.5.14"
+    }
+  },
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
