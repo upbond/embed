@@ -1,6 +1,6 @@
 {
   "name": "@upbond/upbond-embed",
-  "version": "3.0.0-rc.5",
+  "version": "3.0.0-rc.6",
   "description": "Embed script for Upbond",
   "main": "dist/upbondEmbed.cjs.js",
   "module": "dist/upbondEmbed.esm.js",
