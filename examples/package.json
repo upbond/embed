@@ -19,6 +19,17 @@
     "web3-token": "^1.0.6",
     "@toruslabs/http-helpers": "^6.1.1"
   },
+  "resolutions": {
+    "tar": "^8.0.2",
+    "ws": "^8.23.0",
+    "cross-spawn": "^7.1.1",
+    "decode-uri-component": "^0.5.1",
+    "elliptic": "^6.6.1",
+    "pbkdf2": "^3.1.7",
+    "cipher-base": "^1.0.5",
+    "sha.js": "^2.4.12",
+    "secp256k1": "^4.0.4"
+  },
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^18",
