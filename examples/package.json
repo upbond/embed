@@ -19,6 +19,10 @@
     "web3-token": "^1.0.6",
     "@toruslabs/http-helpers": "^6.1.1"
   },
+  "resolutions": {
+    "tar": "^8.0.2",
+    "ws": "^8.23.0"
+  },
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^18",
